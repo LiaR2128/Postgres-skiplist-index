@@ -1,0 +1,10 @@
+results/
+.git
+*.o
+*.so
+*.bc
+regression.diffs
+regression.out
+dist/results*/
+dist/workload/fail/
+run_dist.log

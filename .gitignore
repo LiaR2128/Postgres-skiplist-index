@@ -1,0 +1,10 @@
+results/
+*.o
+*.so
+*.bc
+regression.diffs
+regression.out
+results
+dist/workload/fail/
+dist/workload/mix_fail_*.txt
+dist/results*/
